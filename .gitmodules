@@ -4,3 +4,4 @@
 [submodule "backend"]
 	path = backend
 	url = https://github.com/Ilyavosky/memento-backend.git
+	branch = develop
