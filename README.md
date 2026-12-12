@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **AVISO PARA EVALUADORES: ESTE ES UN SUPER REPO (CONTENEDOR DE SUBMÓDULOS). EL HISTORIAL COMPLETO DE COMMITS, RAMAS Y CONTRIBUCIONES INDIVIDUALES SE ENCUENTRAN EN SUS RESPECTIVOS REPOSITORIOS ORIGINALES:**
+> * **FRONTEND (`main`):** https://github.com/Fullgamer494/Memento-frontend
+> * **BACKEND (`develop`):** https://github.com/Ilyavosky/memento-backend/tree/develop
+
 # Memento
 
 Aplicación web colaborativa que reúne fotos y videos de un grupo tras un viaje, boda o evento, y los transforma en una historia estructurada con respaldo en Google Drive.
